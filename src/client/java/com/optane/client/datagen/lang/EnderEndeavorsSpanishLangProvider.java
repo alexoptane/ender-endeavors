@@ -39,6 +39,10 @@ public class EnderEndeavorsSpanishLangProvider extends FabricLanguageProvider {
         //region Items
         translationBuilder.add(EnderEndeavorsItems.ENDCLOUD_DUST, "Polvo de nube del End");
         translationBuilder.add(EnderEndeavorsItems.ENDER_ESSENCE, "Esencia del End");
+        translationBuilder.add("item.minecraft.potion.effect.levitation", "Poción de Levitación");
+        translationBuilder.add("item.minecraft.splash_potion.effect.levitation", "Poción arrojadiza de Levitación");
+        translationBuilder.add("item.minecraft.lingering_potion.effect.levitation", "Poción persistente de Levitación");
+        translationBuilder.add("potion.potency.9", "X");
         //endregion
     }
 }

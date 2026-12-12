@@ -2,6 +2,7 @@ package com.optane.item;
 
 import com.optane.EnderEndeavors;
 import com.optane.block.EnderEndeavorsBlocks;
+import com.optane.potion.EnderEndeavorsPotions;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -12,6 +13,7 @@ import net.minecraft.util.Util;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
 
 /** Registers the mod's creative tab. */
 public final class EnderEndeavorsCreativeTab {
@@ -45,6 +47,12 @@ public final class EnderEndeavorsCreativeTab {
     private static void populateTab(CreativeModeTab.ItemDisplayParameters context,
                                     CreativeModeTab.Output output) {
         output.accept(EnderEndeavorsItems.ENDCLOUD_DUST);
+        output.accept(PotionContents.createItemStack(Items.POTION, EnderEndeavorsPotions.LEVITATION));
+        output.accept(PotionContents.createItemStack(Items.POTION, EnderEndeavorsPotions.LONG_LEVITATION));
+        output.accept(PotionContents.createItemStack(Items.SPLASH_POTION, EnderEndeavorsPotions.LEVITATION));
+        output.accept(PotionContents.createItemStack(Items.SPLASH_POTION, EnderEndeavorsPotions.LONG_LEVITATION));
+        output.accept(PotionContents.createItemStack(Items.LINGERING_POTION, EnderEndeavorsPotions.LEVITATION));
+        output.accept(PotionContents.createItemStack(Items.LINGERING_POTION, EnderEndeavorsPotions.LONG_LEVITATION));
         output.accept(EnderEndeavorsBlocks.ENDCLOUD);
         output.accept(EnderEndeavorsBlocks.CHARGED_ENDCLOUD);
         output.accept(EnderEndeavorsBlocks.END_SINGULARITY);
