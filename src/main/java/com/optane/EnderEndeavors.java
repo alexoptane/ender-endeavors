@@ -6,6 +6,7 @@ import com.optane.event.EnderEndeavorsEvents;
 import com.optane.item.EnderEndeavorsCreativeTab;
 import com.optane.item.EnderEndeavorsItems;
 import com.optane.particle.EnderEndeavorsParticles;
+import com.optane.potion.EnderEndeavorsPotions;
 import com.optane.radiation.EndRadiationEventHandlers;
 
 import net.fabricmc.api.ModInitializer;
@@ -27,6 +28,7 @@ public class EnderEndeavors implements ModInitializer {
 		EnderEndeavorsBlocks.register();
 		EnderEndeavorsParticles.register();
 		EnderEndeavorsEffects.register();
+		EnderEndeavorsPotions.register();
 		EnderEndeavorsCreativeTab.register();
 		EnderEndeavorsEvents.register();
 		EndRadiationEventHandlers.register();
